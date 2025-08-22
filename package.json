@@ -1,0 +1,21 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@notionhq/client": "^4.0.2",
+    "@woocommerce/woocommerce-rest-api": "^1.0.2",
+    "dayjs": "^1.11.13",
+    "dotenv": "^17.2.1",
+    "node-cron": "^4.2.1"
+  }
+}
